@@ -1,0 +1,28 @@
+# Virtual Environment
+venv/
+venv310/
+__pycache__/
+*.pyc
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data files (too large for GitHub)
+data/*.csv
+*.csv
+
+# Model files (optional)
+*.pkl
+*.joblib
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Outputs (optional - keep or remove)
+# outputs/*.png
